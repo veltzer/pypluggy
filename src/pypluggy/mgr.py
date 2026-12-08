@@ -93,10 +93,10 @@ class Mgr:
         return results
 
     def instantiate_by_attr_name(
-            self,
-            attribute_name: str,
-            attribute_value: str | None = None,
-            class_name: str | None = None,
+        self,
+        attribute_name: str,
+        attribute_value: str | None = None,
+        class_name: str | None = None,
     ) -> Any:
         logger = logging.getLogger(__name__)
         for current_module in self.modules_loaded:
