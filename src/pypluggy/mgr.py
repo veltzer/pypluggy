@@ -41,6 +41,7 @@ class Mgr:
                 logger.debug("got exception %s", e)
                 if self.strict:
                     raise
+                continue
             logger.debug("loaded <%s>", modname)
             self.module_names_loaded.add(modname)
 
